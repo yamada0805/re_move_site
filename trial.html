@@ -12,7 +12,7 @@
 
   <!-- OGP / SNSシェア設定 -->
   <meta property="og:title" content="初回体験セッション | Re Move ランナー専門サポート">
-  <meta property="og:description" content="色々試しても治らなかった、長年の痛み。痛みの原因を動きから見つけ、根本から見直します。初回体験セッション80分・4,400円（毎月5名様限定）。対面（愛知県内）・オンライン対応。">
+  <meta property="og:description" content="色々試しても治らなかった、長年の痛み。痛みの原因を動きから見つけ、根本から見直します。初回体験セッション80分・4,400円。対面（愛知県内）・オンライン対応。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://re-move-run.vercel.app/trial">
   <meta property="og:image" content="https://re-move-run.vercel.app/ogp_image.png">
@@ -24,12 +24,12 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="初回体験セッション | Re Move ランナー専門サポート">
-  <meta name="twitter:description" content="色々試しても治らなかった、長年の痛み。痛みの原因を動きから見つけ、根本から見直します。初回体験セッション80分・4,400円（毎月5名様限定）。対面（愛知県内）・オンライン対応。">
+  <meta name="twitter:description" content="色々試しても治らなかった、長年の痛み。痛みの原因を動きから見つけ、根本から見直します。初回体験セッション80分・4,400円。対面（愛知県内）・オンライン対応。">
   <meta name="twitter:image" content="https://re-move-run.vercel.app/ogp_image.png">
   <meta name="twitter:site" content="@hiro85_yama">
 
   <!-- SEO -->
-  <meta name="description" content="色々試しても治らなかった、長年の痛み。痛みの原因を動きから見つけ、根本から見直します。初回体験セッション80分・4,400円（毎月5名様限定）。対面（愛知県内）・オンライン対応。">
+  <meta name="description" content="色々試しても治らなかった、長年の痛み。痛みの原因を動きから見つけ、根本から見直します。初回体験セッション80分・4,400円。対面（愛知県内）・オンライン対応。">
   <meta name="keywords" content="体験セッション,ランナー,膝痛,足底腱膜炎,鵞足炎,動作改善,理学療法士,愛知,オンライン">
   <meta name="author" content="山田紘暉">
 
@@ -1610,6 +1610,20 @@
   }
   .hero-offer-title { text-shadow: 0 1px 10px rgba(0,0,0,0.45); }
 
+  /* 2026-11-05 料金は体験の1枚だけにした（通常8,800円の並べ表示をやめた） */
+  /* 比較する相手がなくなったので枠で囲まず、上下の細い線の間に価格だけを大きく置く */
+  .offer-compare.offer-single { display: block; max-width: 340px; margin: 28px auto 0; }
+  .offer-single .offer-col-main {
+    display: block; border: 0; border-radius: 0; background: none;
+    border-top: 1px solid rgba(255,255,255,0.32); border-bottom: 1px solid rgba(255,255,255,0.32);
+    padding: 30px 0 28px;
+  }
+  .offer-single .offer-badge { position: static; transform: none; display: inline-block; margin-bottom: 14px; }
+  .offer-single .offer-name { display: inline; font-size: 16px; }
+  .offer-single .offer-min { display: inline; margin: 0 0 0 .6em; font-size: 16px; letter-spacing: 0; }
+  .offer-single .offer-yen { margin-top: 12px; font-size: 40px; }
+  .offer-single .offer-tax { display: inline; margin: 0 0 0 .4em; font-size: 13px; }
+
   @media (max-width: 360px) {
     .offer-compare { gap: 8px; }
     .offer-col { padding: 20px 6px; }
@@ -2291,10 +2305,8 @@
       痛みの原因を、<br>
       <em>動きから根本解決</em>
     </h1>
-    <!-- 月5名：成約が3名以上入ると予約が埋まるため、基本この数で締める（2026-10-05 山田さんの決定） -->
+    <!-- 2026-11-05 「毎月5名様限定」と「通常1回8,800円」の取り消し線表示をやめた（山田さんの決定）。受付の目安は社内で管理 -->
     <div class="hero-offer-box">
-      <p class="hero-limit">毎月5名様限定</p>
-      <p class="hero-anchor">通常1回 <s>8,800円</s> のところ</p>
       <p class="hero-price"><span>初回限定</span>体験セッション80分</p>
       <p class="hero-price-num"><strong>¥4,400</strong><small>税込</small></p>
     </div>
@@ -2662,15 +2674,9 @@
   <div class="container">
     <div class="fade-in">
       <span class="section-label">Trial Session</span>
-      <p class="hero-limit offer-limit">毎月5名様限定</p>
       <h2 class="hero-offer-title">体験セッションのご案内</h2>
     </div>
-    <div class="offer-compare fade-in">
-      <div class="offer-col offer-col-sub">
-        <p class="offer-name">通常セッション</p>
-        <p class="offer-min">50分</p>
-        <p class="offer-yen">¥8,800</p>
-      </div>
+    <div class="offer-compare offer-single fade-in">
       <div class="offer-col offer-col-main">
         <span class="offer-badge">初回限定</span>
         <p class="offer-name">体験セッション</p>
@@ -2832,7 +2838,8 @@
       </div>
     </div>
     <p class="ns-fine fade-in">※ 料金は各プランの総額です。継続契約は必須ではありません。</p>
-    <p class="ns-more fade-in"><a href="/plans" class="ns-more-link">プランと料金の詳細を見る</a></p>
+    <p class="ns-fine fade-in">初回体験セッションの最後に、コースをお選びいただく機会があります。あらかじめご覧いただけます。</p>
+    <p class="ns-more fade-in"><a href="/plans" class="ns-more-link">コースの内容と料金を見る</a></p>
 
   </div>
 </section>
@@ -2964,8 +2971,6 @@
       <h2 class="final-cta-heading">もう一度、マラソンを<br>思いきり走るために</h2>
       <p class="final-cta-text">色々試しても変わらなかった痛みの原因は、あなたの動きの中にあるかもしれません。まずは体験セッションで、その原因を一緒に確かめましょう。</p>
       <div class="hero-offer-box final-offer-box">
-        <p class="hero-limit">毎月5名様限定</p>
-        <p class="hero-anchor">通常1回 <s>8,800円</s> のところ</p>
         <p class="hero-price"><span>初回限定</span>体験セッション80分</p>
         <p class="hero-price-num"><strong>¥4,400</strong><small>税込</small></p>
       </div>

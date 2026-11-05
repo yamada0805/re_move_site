@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>根本改善プログラム | Re Move ランナー専門サポート</title>
-<meta name="description" content="根本改善プログラム（ライトプラン・トータルサポートプラン）の内容と料金です。">
+<meta name="description" content="初回体験セッションの最後にご案内する、根本改善プログラム（ライトプラン・トータルサポートプラン）の内容と料金です。">
 <link rel="canonical" href="https://re-move-run.vercel.app/plans">
 <meta property="og:title" content="根本改善プログラム | Re Move ランナー専門サポート">
 <meta property="og:url" content="https://re-move-run.vercel.app/plans">
@@ -29,6 +29,7 @@
         --muted:#666e76;--line:#dde3ea;--deep:#1a2332;--soft:#fdf4ed}
   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
+  section[id]{scroll-margin-top:72px}
   body{font-family:'Zen Kaku Gothic New',sans-serif;background:#fff;color:var(--ink);line-height:1.9;letter-spacing:.02em;-webkit-text-size-adjust:100%}
   a{color:inherit}
   .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
@@ -174,6 +175,48 @@
   .cta .btn{margin-top:26px;font-size:17px;padding:17px 40px}
   .back{display:block;margin-top:22px;font-size:14px;color:rgba(255,255,255,.78)}
 
+
+  /* 2026-11-05 体験セッションの場でも事前にも使う共通ページにするための追加（/planから移した部分） */
+  .lead{margin-top:22px;max-width:680px;font-size:16px}
+  .sub-t{margin-top:44px;font-family:'Shippori Mincho',serif;font-weight:700;font-size:21px;line-height:1.6}
+  .incl{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px;margin-top:28px}
+  .incl div{display:flex;align-items:baseline;gap:14px;padding:18px 0;border-bottom:1px solid var(--line);font-size:17px}
+  .incl div::before{content:'';flex:none;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  .incl small{display:block;font-size:14px;color:var(--muted);line-height:1.7}
+  .kokkaku{margin-top:36px;background:#eef2f6;border-radius:10px;padding:28px 30px}
+  .kokkaku h3{font-family:'Shippori Mincho',serif;font-weight:700;font-size:17px}
+  .kokkaku p{font-size:15.5px;line-height:1.9;margin-top:12px}
+  .kokkaku p b{font-weight:700}
+  .say{font-family:'Shippori Mincho',serif;font-weight:700;font-size:21px;line-height:1.85;margin-top:40px;padding:26px 28px;background:#fff;border-left:4px solid var(--accent);border-radius:0 8px 8px 0;max-width:880px}
+  .say em{font-style:normal;color:var(--accent-text)}
+  .say-sub{display:block;margin-top:16px;font-family:'Zen Kaku Gothic New',sans-serif;font-size:16px;font-weight:400;color:var(--muted);line-height:1.95}
+  .body{max-width:780px;font-size:16.5px;margin-top:22px}
+  .body p+p{margin-top:18px}
+  .figset{margin-top:34px}
+  .figset-t{font-family:'Shippori Mincho',serif;font-weight:700;font-size:21px;line-height:1.6}
+  .figrow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+  .figrow.two{grid-template-columns:repeat(2,1fr)}
+  .figrow figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 14px 10px}
+  .figrow figcaption{margin:0 0 4px;min-height:44px}
+  .figrow figcaption b{display:block;font-size:14.5px;line-height:1.5}
+  .figrow figcaption span{display:block;font-size:12px;color:var(--muted);margin-top:3px;line-height:1.65}
+  .figrow svg{width:100%;height:auto;display:block}
+  .figrow .lb{font-size:9px;fill:var(--muted)}
+  .figrow .an{font-size:9.5px;font-weight:700}
+  .figrow .sess{font-size:7px}
+  .figrow .xx{font-size:13px;font-weight:700}
+  .fignote{font-size:13px;color:var(--muted);margin-top:16px;line-height:1.85}
+  .flow{list-style:none;margin-top:30px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .flow li{background:var(--paper);border-radius:12px;padding:20px 18px}
+  .flow li span{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px}
+  .flow li b{display:block;margin-top:10px;font-family:'Shippori Mincho',serif;font-weight:800;font-size:17px;line-height:1.5}
+  .flow li p{margin-top:6px;font-size:14px;color:#4a5260;line-height:1.85}
+  .pay{margin-top:32px;border-top:1px solid var(--line)}
+  .pay div{display:grid;grid-template-columns:12em 1fr;gap:16px;padding:16px 4px;border-bottom:1px solid var(--line);font-size:15px}
+  .pay dt{font-weight:700}
+  .links{margin-top:22px;font-size:14px;color:var(--muted)}
+  .links a{text-decoration:underline}
+
   footer {
     background: #111d2b;
     padding: 56px 24px 40px;
@@ -241,6 +284,11 @@
     .wrap{padding:0 20px}
     section.s{padding:64px 0}
     .pcards,.values,.goals,.pillars{grid-template-columns:1fr}
+    .incl,.figrow,.figrow.two,.flow{grid-template-columns:1fr}
+    .pay div{grid-template-columns:1fr;gap:4px}
+    .kokkaku{padding:24px 22px}
+    .say{font-size:18px;padding:22px 20px;margin-top:32px}
+    .figset-t,.sub-t{font-size:19px}
     .chev{clip-path:none;border-radius:10px;padding:12px 16px}
     .pillar + .pillar{margin-top:10px}
     .hero{padding:48px 0 44px}
@@ -276,6 +324,10 @@
     <p class="crumb"><a href="/trial">初回体験セッション</a>　›　根本改善プログラム</p>
     <p class="catch">痛みなく、走れる身体を取り戻す</p>
     <h1>根本改善プログラム</h1>
+    <p class="lead">初回体験セッションの最後に、コースをお選びいただく機会があります。あらかじめご覧いただくと、当日の検討がスムーズです。</p>
+    <nav class="chips" aria-label="このページの内容">
+      <a href="#course">コースの選び方</a><a href="#price">料金と内容</a><a href="#core">3つの柱</a><a href="#support">サポートの内容</a><a href="#why">頻度と復帰</a><a href="#pay">お申し込みとお支払い</a><a href="#faq">FAQ</a>
+    </nav>
     </div>
    </div>
   </div>
@@ -314,33 +366,6 @@
   </div>
 </section>
 
-<section class="s alt" id="core">
-  <div class="wrap">
-    <span class="sec-en">Core</span>
-    <h2 class="t">トータルサポートプランの3つの柱</h2>
-    <div class="pillars">
-      <div class="pillar">
-        <div class="chev c1"><i>1</i>セッション</div>
-        <div class="pph fit"><img src="img/pillar-move-440.jpg" alt="動きの改善のbefore・after（うつ伏せでの脚上げ）" width="440" height="480" loading="lazy"></div>
-        <h3>根本原因の動きを改善する</h3>
-        <p class="ptx">痛みの原因になっている動きに対して、セッションではアプローチしていきます。動きのクセは、時間が経つとまた元に戻ってしまうため、適切な頻度と回数で根本改善を目指します。</p>
-      </div>
-      <div class="pillar">
-        <div class="chev c2"><i>2</i>セルフエクササイズ</div>
-        <div class="pph"><img src="img/pillar-self-720.jpg" alt="膝を抱えて行うセルフエクササイズ" width="720" height="900" loading="lazy" style="object-position:50% 38%"></div>
-        <h3>あなたに合った動きを、継続・定着させる</h3>
-        <p class="ptx">自宅で行えるエクササイズを、あなたの状態に合わせてお伝えします。セッションとセッションの間でもエクササイズをチェックし、良い動きの継続・定着をサポートします。</p>
-      </div>
-      <div class="pillar">
-        <div class="chev c3"><i>3</i>練習設計</div>
-        <div class="pph"><img src="img/pillar-run-640.webp" alt="公園を走るランナー" width="640" height="904" loading="lazy" style="object-position:30% 52%"></div>
-        <h3>復帰まで、サポートする</h3>
-        <p class="ptx">痛みが治まると、つい走る量を一気に戻して、また痛める方が少なくありません。走る距離・ペース・頻度は状態を見ながら調整し、復帰までを伴走します。</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="s" id="price">
   <div class="wrap">
     <span class="sec-en">Price</span>
@@ -371,10 +396,105 @@
     <p class="notes">※ 骨格動作タイプ診断は、株式会社HURECのサービスを利用します。</p>
     <div class="cta-row">
       <a href="https://lin.ee/tjPDQay" class="btn" data-cta-position="plans_mid" data-cta-label="体験申込_継続詳細" target="_blank" rel="noopener">初回体験セッションに申し込む</a>
-      <p>初回体験セッション80分 ¥4,400（税込）／毎月5名様限定</p>
+      <p>初回体験セッション80分 ¥4,400（税込）</p>
     </div>
   </div>
 </section>
+
+<section class="s alt" id="core">
+  <div class="wrap">
+    <span class="sec-en">Core</span>
+    <h2 class="t">トータルサポートプランの3つの柱</h2>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="chev c1"><i>1</i>セッション</div>
+        <div class="pph fit"><img src="img/pillar-move-440.jpg" alt="動きの改善のbefore・after（うつ伏せでの脚上げ）" width="440" height="480" loading="lazy"></div>
+        <h3>根本原因の動きを改善する</h3>
+        <p class="ptx">痛みの原因になっている動きに対して、セッションではアプローチしていきます。動きのクセは、時間が経つとまた元に戻ってしまうため、適切な頻度と回数で根本改善を目指します。</p>
+      </div>
+      <div class="pillar">
+        <div class="chev c2"><i>2</i>セルフエクササイズ</div>
+        <div class="pph"><img src="img/pillar-self-720.jpg" alt="膝を抱えて行うセルフエクササイズ" width="720" height="900" loading="lazy" style="object-position:50% 38%"></div>
+        <h3>あなたに合った動きを、継続・定着させる</h3>
+        <p class="ptx">自宅で行えるエクササイズを、あなたの状態に合わせてお伝えします。セッションとセッションの間でもエクササイズをチェックし、良い動きの継続・定着をサポートします。</p>
+      </div>
+      <div class="pillar">
+        <div class="chev c3"><i>3</i>練習設計</div>
+        <div class="pph"><img src="img/pillar-run-640.webp" alt="公園を走るランナー" width="640" height="904" loading="lazy" style="object-position:30% 52%"></div>
+        <h3>復帰まで、サポートする</h3>
+        <p class="ptx">痛みが治まると、つい走る量を一気に戻して、また痛める方が少なくありません。走る距離・ペース・頻度は状態を見ながら調整し、復帰までを伴走します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="support">
+  <div class="wrap">
+    <span class="sec-en">Support</span>
+    <h2 class="t">サポートの内容</h2>
+    <div class="incl">
+      <div><span><b>パーソナルセッション</b>　1回50分<small>動作分析と介入で、痛みの原因となっている「動き」を変えていきます</small></span></div>
+      <div><span><b>エクササイズ動画のお渡し</b><small>セッションで行ったエクササイズを、お客様ごとに撮影した動画でお渡しします</small></span></div>
+      <div><span><b>エクササイズチェック</b><small>ご自身に合ったメニューとセルフケアを動画でお渡しし、正しくできているかをLINEで確認します</small></span></div>
+      <div><span><b>走りの分析と練習設計</b><small>走りの撮影と分析は月1回。距離とペースの調整は、そのときどきの状態に合わせて随時ご相談いただけます</small></span></div>
+      <div><span><b>LINE相談</b><small>痛みの変化や練習の不安を、期間中LINEでご相談いただけます</small></span></div>
+      <div><span><b>ビフォーアフター動画</b><small>どのセッションでも撮影し、身体の変化を目で確かめられます</small></span></div>
+      <div><span><b>骨格動作タイプ診断</b>　1回<small>ご自身の骨格に合った姿勢・動き・走り方の傾向をお伝えします</small></span></div>
+    </div>
+
+    <div class="kokkaku">
+      <h3>骨格動作タイプ診断について</h3>
+      <p>姿勢や身体の使い方に、一つの正解はありません。人それぞれに合った動きがあり、<b>それができることが、怪我のリスクを下げ、パフォーマンスを発揮する土台になります。</b></p>
+      <p>株式会社HURECが提供する診断です。<b>16分類された骨格動作タイプ</b>から、ご自身の骨格に合った姿勢・動き・走り方の傾向がわかります。</p>
+      <p>サポートでは、その結果にもとづいたエクササイズ・トレーニング・ケアをお渡しし、ご自身の骨格に合った身体の使い方の獲得を目指します。</p>
+    </div>
+  </div>
+</section>
+
+<section class="s alt" id="why">
+  <div class="wrap">
+    <span class="sec-en">Why</span>
+    <h2 class="t">痛みを繰り返さないために必要なこと</h2>
+    <div class="figset" style="margin-top:34px">
+      <p class="figset-t">同じ1か月でも、ここまで差が出ます</p>
+      <div class="figrow"><figure><figcaption><b>間隔が空く</b><span>次までに、ほぼ戻ってしまう</span></figcaption><svg viewBox="0 0 300 276" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="間隔が空く"><rect x="40" y="139.5" width="246" height="60.5" fill="#f6ded3" opacity=".5"/><text class="lb" x="52" y="194" fill="#b8480c">この下では痛みが出る</text><line x1="40" y1="24" x2="40" y2="200" stroke="#dde3ea"/><line x1="40" y1="200" x2="286" y2="200" stroke="#dde3ea"/><text class="lb" x="286" y="224" text-anchor="end">日数</text><text class="lb" x="12" y="112" transform="rotate(-90 12 112)" text-anchor="middle">身体の機能</text><path d="M 49.0 167.0 L 49.0 117.5 L 167.5 164.2 L 167.5 114.8 L 286.0 161.5" fill="none" stroke="#808d99" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><text class="sess" x="49.0" y="210" text-anchor="middle" fill="#666e76">&#9650;</text><text class="sess" x="167.5" y="210" text-anchor="middle" fill="#666e76">&#9650;</text><circle cx="286.0" cy="161.5" r="3.4" fill="#808d99"/></svg></figure><figure><figcaption><b>頻度を確保する</b><span>戻りきる前に、次のセッション</span></figcaption><svg viewBox="0 0 300 276" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="頻度を確保する"><rect x="40" y="139.5" width="246" height="60.5" fill="#f6ded3" opacity=".5"/><text class="lb" x="52" y="194" fill="#b8480c">この下では痛みが出る</text><line x1="40" y1="24" x2="40" y2="200" stroke="#dde3ea"/><line x1="40" y1="200" x2="286" y2="200" stroke="#dde3ea"/><text class="lb" x="286" y="224" text-anchor="end">日数</text><text class="lb" x="12" y="112" transform="rotate(-90 12 112)" text-anchor="middle">身体の機能</text><path d="M 49.0 167.0 L 49.0 117.5 L 128.0 147.8 L 128.0 98.2 L 207.0 128.5 L 207.0 79.0 L 286.0 109.2" fill="none" stroke="#5a6874" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><text class="sess" x="49.0" y="210" text-anchor="middle" fill="#666e76">&#9650;</text><text class="sess" x="128.0" y="210" text-anchor="middle" fill="#666e76">&#9650;</text><text class="sess" x="207.0" y="210" text-anchor="middle" fill="#666e76">&#9650;</text><circle cx="286.0" cy="109.2" r="3.4" fill="#5a6874"/></svg></figure><figure><figcaption><b>頻度を確保する ＋ エクササイズチェック</b><span>戻り幅そのものが小さくなる</span></figcaption><svg viewBox="0 0 300 276" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="頻度を確保する ＋ エクササイズチェック"><rect x="40" y="139.5" width="246" height="60.5" fill="#f6ded3" opacity=".5"/><text class="lb" x="52" y="194" fill="#b8480c">この下では痛みが出る</text><line x1="40" y1="24" x2="40" y2="200" stroke="#dde3ea"/><line x1="40" y1="200" x2="286" y2="200" stroke="#dde3ea"/><text class="lb" x="286" y="224" text-anchor="end">日数</text><text class="lb" x="12" y="112" transform="rotate(-90 12 112)" text-anchor="middle">身体の機能</text><path d="M 49.0 167.0 L 49.0 117.5 L 128.0 131.2 L 128.0 81.8 L 207.0 95.5 L 207.0 46.0 L 286.0 59.8" fill="none" stroke="#f07020" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><text class="sess" x="49.0" y="210" text-anchor="middle" fill="#666e76">&#9650;</text><text class="sess" x="128.0" y="210" text-anchor="middle" fill="#666e76">&#9650;</text><text class="sess" x="207.0" y="210" text-anchor="middle" fill="#666e76">&#9650;</text><circle cx="286.0" cy="59.8" r="3.4" fill="#f07020"/></svg></figure></div>
+      <p class="fignote">※ 変化のしかたを説明するための概念図です。実測値ではありません。▲はセッションを実施した日です。</p>
+    </div>
+
+    <p class="say">だからこそ、その場の調整を重ねるのではなく、<br><em>良い動きを継続して身につけていくこと</em>が大切になります。<span class="say-sub">そのためには、セッションの頻度をしっかり確保することが欠かせません。Re Moveでは、そのためのプランをご用意しています。</span></p>
+    <h3 class="sub-t">よくある失敗</h3>
+    <div class="body">
+      <p>日常生活で痛みが消えた。ジョグでも痛みが出なくなった。<b>そこで一気に距離とペースを戻して、また痛める。</b>いちばん多い失敗です。</p>
+      <p><b>「痛みがなくなった＝治った」ではありません。</b>ランニングの負荷が、いまの身体の機能で耐えられる量を超えると、また再発してしまいます。</p>
+    </div>
+    <div class="figset" style="margin-top:34px">
+      <div class="figrow two"><figure><figcaption><b>自己判断で戻す</b><span>痛みが消えた時点で、一気に距離とペースを上げてしまう</span></figcaption><svg viewBox="0 0 320 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="自己判断で戻す"><path d="M 50.0 134.7 L 146.0 97.3 L 169.5 92.2 L 184.4 127.9 L 306.0 97.3 L 306.0 172.0 L 50.0 172.0 Z" fill="#e9eef3"/><path d="M 50.0 134.7 L 146.0 97.3 L 169.5 92.2 L 184.4 127.9 L 306.0 97.3" fill="none" stroke="#808d99" stroke-width="1.2" stroke-dasharray="4 3"/><line x1="42" y1="26" x2="42" y2="172" stroke="#dde3ea"/><line x1="42" y1="172" x2="306" y2="172" stroke="#dde3ea"/><text class="lb" x="50.0" y="187" text-anchor="middle">0</text><text class="lb" x="135.3" y="187" text-anchor="middle">1</text><text class="lb" x="220.7" y="187" text-anchor="middle">2</text><text class="lb" x="306.0" y="187" text-anchor="middle">3</text><text class="lb" x="306" y="200" text-anchor="end">か月</text><text class="lb" x="13" y="99" transform="rotate(-90 13 99)" text-anchor="middle">走る量（距離・ペース）</text><path d="M 50.0 158.4 L 141.7 153.3 L 148.1 104.1 L 156.7 66.7 L 169.5 66.7 L 175.9 161.8 L 306.0 141.4" fill="none" stroke="#5a6874" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><text class="an" x="122.5" y="131.3" text-anchor="middle" fill="#666e76">痛みが消えた</text><line x1="141.7" y1="138.0" x2="141.7" y2="149.9" stroke="#808d99" stroke-width="1"/><text class="xx" x="163.1" y="53.2" text-anchor="middle" fill="#c0392b">&#10005;</text><text class="an" x="163.1" y="39.6" text-anchor="middle" fill="#c0392b">再発</text></svg></figure><figure><figcaption><b>設計して戻す</b><span>いま耐えられる量を見ながら、少しずつ上げる</span></figcaption><svg viewBox="0 0 320 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="設計して戻す"><path d="M 50.0 134.7 L 306.0 46.4 L 306.0 172.0 L 50.0 172.0 Z" fill="#e9eef3"/><path d="M 50.0 134.7 L 306.0 46.4" fill="none" stroke="#808d99" stroke-width="1.2" stroke-dasharray="4 3"/><line x1="42" y1="26" x2="42" y2="172" stroke="#dde3ea"/><line x1="42" y1="172" x2="306" y2="172" stroke="#dde3ea"/><text class="lb" x="50.0" y="187" text-anchor="middle">0</text><text class="lb" x="135.3" y="187" text-anchor="middle">1</text><text class="lb" x="220.7" y="187" text-anchor="middle">2</text><text class="lb" x="306.0" y="187" text-anchor="middle">3</text><text class="lb" x="306" y="200" text-anchor="end">か月</text><text class="lb" x="13" y="99" transform="rotate(-90 13 99)" text-anchor="middle">走る量（距離・ペース）</text><path d="M 50.0 158.4 L 82.0 158.4 L 82.0 138.0 L 114.0 138.0 L 114.0 124.5 L 146.0 124.5 L 146.0 114.3 L 178.0 114.3 L 178.0 104.1 L 210.0 104.1 L 210.0 93.9 L 242.0 93.9 L 242.0 83.7 L 274.0 83.7 L 274.0 73.5 L 306.0 73.5" fill="none" stroke="#f07020" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><text class="an" x="306.0" y="49.8" text-anchor="end" fill="#b8480c">耐えられる量の内側で増やす</text></svg></figure></div>
+      <p class="fignote">※ 変化のしかたを説明するための概念図です。実測値ではありません。<br>グレーの面が「いま耐えられる量」、太い線が「実際に走った量」です。</p>
+    </div>
+
+    <p class="say">だからこそ、再発を繰り返さないための<br><em>復帰に向けた練習メニューの設計まで</em>、一緒に行います。</p>
+  </div>
+</section>
+
+<section class="s" id="pay">
+  <div class="wrap">
+    <span class="sec-en">Flow</span>
+    <h2 class="t">お申し込みとお支払い</h2>
+    <ol class="flow">
+      <li><span>1</span><b>初回体験セッション</b><p>動きを分析し、その場での変化を確認します。</p></li>
+      <li><span>2</span><b>コースのご案内</b><p>セッションの最後に、状態と目標に合わせたコースをご案内します。</p></li>
+      <li><span>3</span><b>お申し込み</b><p>初回体験セッションのあとにご案内するお申し込みフォームで、コース・開始月・お支払い回数を選び、規約を確認します。</p></li>
+      <li><span>4</span><b>お支払い・開始</b><p>ご案内のメールに記載の期日までにお振込みいただき、開始月から始まります。</p></li>
+    </ol>
+    <dl class="pay">
+      <div><dt>お支払い</dt><dd>一括、または分割（ライトプランは3回まで、トータルサポートの4ヶ月プランは4回まで、6ヶ月・6ヶ月集中プランは6回まで）。分割にしても総額は変わりません。回数はお申し込みの際にお選びいただきます。</dd></div>
+      <div><dt>価格</dt><dd>すべて税込です。お振込みの手数料はお客様のご負担となります。</dd></div>
+    </dl>
+    <p class="links"><a href="/terms/riyoukiyaku-v3.0.pdf" target="_blank" rel="noopener">利用規約（PDF）</a>　／　<a href="/tokushoho-plan">特定商取引法に基づく表記</a></p>
+  </div>
+</section>
+
+
 
 <section class="s alt" id="faq">
   <div class="wrap">
@@ -383,7 +503,10 @@
     <div class="faq">
       <details><summary>プログラム中も、走り続けられますか</summary><p class="a">走ることを一律にお止めすることはありません。痛みの状態を見ながら、ご相談して決めていきます。<br>ただし私は医師ではないため、診断はできません。医療機関での対応が必要と思われる場合は、受診をおすすめしています。</p></details>
       <details><summary>忙しい時期もあり、続けられるか不安です</summary><p class="a">ペースはご予定に合わせてご相談しながら決めます。加えて、お客様ごとのエクササイズ動画をお渡しし、期間中はLINEでご相談いただけます。</p></details>
+      <details><summary>どのコースが合うか分かりません</summary><p class="a">初回体験セッションの内容をもとに、状態と目標に合わせてご案内します。事前にお決めいただく必要はありません。</p></details>
       <details><summary>単発セッションを続けるのと、何が違いますか</summary><p class="a">単発は、その1回の中で動きを整えるものです。根本改善プログラムは、セッションとセッションの間も含めてサポートします。</p></details>
+      <details><summary>オンラインだけで変わりますか</summary><p class="a">触れて行う部分はできませんが、アプローチの核である動作分析と動作改善は、対面と変わらず行えます。体験セッションでお伝えした内容を、そのまま続けていく形です。</p></details>
+      <details><summary>プログラムが終わったあとは、どうなりますか</summary><p class="a">プログラム終了後は、ご希望される方に対して、メンテナンスや更なるパフォーマンスアップのために継続できるプランもご用意しております。</p></details>
     </div>
   </div>
 </section>
@@ -391,7 +514,7 @@
 <section class="cta">
   <div class="wrap">
     <h2>まずは、初回体験セッションから</h2>
-    <p class="offer"><span>毎月5名様限定</span>初回体験セッション80分<b>¥4,400</b>（税込）</p>
+    <p class="offer"><span>初回限定</span>初回体験セッション80分<b>¥4,400</b>（税込）</p>
     <a href="https://lin.ee/tjPDQay" class="btn" data-cta-position="plans_bottom" data-cta-label="体験申込_継続詳細" target="_blank" rel="noopener">初回セッションに申し込む</a>
     <a href="/trial" class="back">← 初回体験セッションのページへ戻る</a>
   </div>

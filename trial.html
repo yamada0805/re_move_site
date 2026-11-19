@@ -2108,7 +2108,11 @@
   .hero-offer-box { margin: 26px 0 30px; opacity: 0; animation: fadeUp 0.8s 0.6s forwards; }
   .hero-limit { display: inline-block; padding: 4px 12px; border: 1px solid var(--accent-light); color: var(--accent-light); font-size: 13px; font-weight: 700; letter-spacing: .08em; }
   .hero-anchor { margin-top: 12px; font-size: 14px; color: rgba(255,255,255,0.85); }
-  .hero-anchor s { text-decoration-thickness: 1px; }
+  /* 2026-11-19 取り消し線を横線から斜線に（山田さん） */
+  .hero-anchor s { text-decoration: none; position: relative; display: inline-block; }
+  .hero-anchor s::after { content: ""; position: absolute; inset: 4px 3px; background: linear-gradient(to top left, transparent calc(50% - 0.9px), currentColor calc(50% - 0.9px), currentColor calc(50% + 0.9px), transparent calc(50% + 0.9px)); }
+  /* 2026-11-19 冒頭にも実施形式を表示（山田さん） */
+  .hero-format { margin-top: 8px; font-size: 13px; color: rgba(255,255,255,0.85); letter-spacing: .02em; }
   .hero-price { margin-top: 2px; font-size: 15px; font-weight: 700; color: #fff; }
   .hero-price span { color: var(--accent-light); margin-right: 10px; }
   .hero-price-num { line-height: 1.1; margin-top: 2px; }
@@ -2310,6 +2314,7 @@
       <p class="hero-anchor">通常1回 <s>8,800円</s> のところ</p>
       <p class="hero-price"><span>初回限定</span>体験セッション80分</p>
       <p class="hero-price-num"><strong>¥4,400</strong><small>税込</small></p>
+      <p class="hero-format">対面（愛知県内）／ オンライン（Zoom）</p>
     </div>
     <div class="hero-ctas">
       <a href="https://lin.ee/tjPDQay" data-cta-position="hero" data-cta-label="体験申込_冒頭" class="cta-primary" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>LINEで申し込み</a>
@@ -2808,7 +2813,7 @@
   </div>
 </section>
 
-<!-- 11. 根本改善プログラム（2カテゴリーの「〜」料金のみ。5プランの詳細は /plans。2026-10-23 CEO方針） -->
+<!-- 11. 根本改善プログラム（2026-11-19 CEO：料金・プランのカードは載せず、説明文と/plansへのボタンだけ。2026-10-23の「〜」料金表示を置き換え） -->
 <section class="nextstep">
   <div class="container">
     <div class="fade-in">
@@ -2821,29 +2826,7 @@
       <p>だからこそRe Moveでは、症状や状態に合わせて<span class="nowrap">3〜6ヶ月</span>で根本改善を目指すプログラムをご用意しています。</p>
     </div>
 
-    <div class="ns-cards fade-in">
-      <div class="ns-card">
-        <p class="ns-ribbon">走れてはいるけれど、痛みや怪我が不安な方向け</p>
-        <div class="ns-card-in">
-          <h3>ライトプラン</h3>
-          <p class="ns-card-aim">身体の使い方・動きを見直して、不安なく走り続けられる身体を目指す</p>
-          <p class="ns-card-term">3ヶ月間　全6〜9回</p>
-          <p class="ns-card-price"><b>57,000円</b>〜<small>（総額・税込）</small></p>
-          <p class="ns-card-mo">月あたり19,000円〜</p>
-        </div>
-      </div>
-      <div class="ns-card">
-        <p class="ns-ribbon">痛みが強く、思うように走れていない方向け</p>
-        <div class="ns-card-in">
-          <h3>トータルサポートプラン</h3>
-          <p class="ns-card-aim">痛みの根本原因にアプローチし、痛みなく走れる身体を目指す</p>
-          <p class="ns-card-term">4〜6ヶ月間　全12〜24回</p>
-          <p class="ns-card-price"><b>198,000円</b>〜<small>（総額・税込）</small></p>
-          <p class="ns-card-mo">月あたり48,000円〜</p>
-        </div>
-      </div>
-    </div>
-    <p class="ns-fine fade-in">※ 料金は各プランの総額です。継続契約は必須ではありません。</p>
+    <p class="ns-fine fade-in">※ 継続契約は必須ではありません。</p>
     <p class="ns-more fade-in"><a href="/plans" class="ns-more-link">プランと料金の詳細を見る</a></p>
 
   </div>

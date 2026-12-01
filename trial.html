@@ -176,6 +176,7 @@
   }
 
   /* ───── HEADER ───── */
+  #program { scroll-margin-top: 72px; } /* 2026-12-01 /plansの「戻る」から、この段の見出しが固定ヘッダーに隠れない位置へ */
   header {
     position: fixed;
     top: 0; left: 0; right: 0;
@@ -2961,7 +2962,7 @@
 </section>
 
 <!-- 11. 根本改善プログラム（2026-11-19 CEO：料金・プランのカードは載せず、説明文と/plansへのボタンだけ。2026-10-23の「〜」料金表示を置き換え） -->
-<section class="nextstep">
+<section class="nextstep" id="program">
   <div class="container">
     <div class="fade-in">
       <span class="section-label">Next Step</span>
@@ -3201,5 +3202,20 @@
   })();
 </script>
 
+<script>
+  /* 2026-12-01 /plansの「戻る」(/trial#program) から来た時、画像・書体の読み込みで位置がずれるため、読み込み後に段の位置へ合わせ直す */
+  (function () {
+    if (location.hash !== '#program') return;
+    var go = function () {
+      var el = document.getElementById('program');
+      if (el) el.scrollIntoView({ block: 'start', behavior: 'instant' });
+    };
+    window.addEventListener('load', function () {
+      go();
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(go);
+      setTimeout(go, 500);
+    });
+  })();
+</script>
 </body>
 </html>

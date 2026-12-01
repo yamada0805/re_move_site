@@ -12,7 +12,7 @@
 
   <!-- OGP / SNSシェア設定 -->
   <meta property="og:title" content="初回体験セッション | Re Move ランナー専門サポート">
-  <meta property="og:description" content="色々試しても治らなかった、長年の痛み。痛みの原因を動きから見つけ、根本から見直します。初回体験セッション80分・4,400円。対面（愛知県内）・オンライン対応。">
+  <meta property="og:description" content="色々試しても治らなかった、長年の痛み。痛みの原因を動きから見つけ、根本から見直します。初回体験セッション80分・4,400円（毎月5名様限定）。対面（愛知県内）・オンライン対応。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://re-move-run.vercel.app/trial">
   <meta property="og:image" content="https://re-move-run.vercel.app/ogp_image.png">
@@ -24,12 +24,12 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="初回体験セッション | Re Move ランナー専門サポート">
-  <meta name="twitter:description" content="色々試しても治らなかった、長年の痛み。痛みの原因を動きから見つけ、根本から見直します。初回体験セッション80分・4,400円。対面（愛知県内）・オンライン対応。">
+  <meta name="twitter:description" content="色々試しても治らなかった、長年の痛み。痛みの原因を動きから見つけ、根本から見直します。初回体験セッション80分・4,400円（毎月5名様限定）。対面（愛知県内）・オンライン対応。">
   <meta name="twitter:image" content="https://re-move-run.vercel.app/ogp_image.png">
   <meta name="twitter:site" content="@hiro85_yama">
 
   <!-- SEO -->
-  <meta name="description" content="色々試しても治らなかった、長年の痛み。痛みの原因を動きから見つけ、根本から見直します。初回体験セッション80分・4,400円。対面（愛知県内）・オンライン対応。">
+  <meta name="description" content="色々試しても治らなかった、長年の痛み。痛みの原因を動きから見つけ、根本から見直します。初回体験セッション80分・4,400円（毎月5名様限定）。対面（愛知県内）・オンライン対応。">
   <meta name="keywords" content="体験セッション,ランナー,膝痛,足底腱膜炎,鵞足炎,動作改善,理学療法士,愛知,オンライン">
   <meta name="author" content="山田紘暉">
 
@@ -2255,6 +2255,76 @@
   .hero-offer.offer-mid .hero-offer-cta .cta-primary {
     min-width: 280px; justify-content: center; padding: 19px 40px; font-size: 16px;
   }
+
+  /* 見本：痛みのループ図 */
+  .cx-flow { margin: 34px auto 8px; max-width: 640px; display: grid; gap: 14px; }
+  .cx-row { border-radius: 6px; padding: 16px 14px 14px; }
+  .cx-row-old { background: #eef1f4; }
+  .cx-row-new { background: #fff4ec; border: 1.5px solid rgba(240,112,32,.45); }
+  .cx-row-label { font-weight: 700; font-size: 14.5px; margin-bottom: 12px; text-align: center; }
+  .cx-row-old .cx-row-label { color: var(--muted); }
+  .cx-row-new .cx-row-label { color: var(--accent-text); }
+  .cx-steps { list-style: none; display: grid; grid-template-columns: 1fr 18px 1fr 18px 1fr; align-items: stretch; padding: 0; margin: 0; }
+  .cx-steps li { background: #fff; border-radius: 4px; padding: 10px 6px; font-size: 13px; line-height: 1.55; text-align: center; display: flex; align-items: center; justify-content: center; color: var(--ink); }
+  .cx-steps .cx-arr { background: none; padding: 0; color: #9aa5b1; font-size: 13px; }
+  .cx-row-new .cx-steps .cx-arr { color: var(--accent); }
+  .cx-row-old .cx-steps li.cx-bad { color: var(--accent-text); font-weight: 700; }
+  .cx-row-new .cx-steps li.cx-good { background: var(--accent); color: #fff; font-weight: 700; }
+  .cx-loop { display: block; width: 100%; height: 26px; margin-top: 2px; }
+  .cx-loop-txt { text-align: center; font-size: 12.5px; color: var(--muted); margin-top: -2px; }
+
+  /* 見本A：人型を大きく */
+  .cxA-item { display: grid; grid-template-columns: 124px 1fr; gap: 14px; align-items: start; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 16px 14px; margin-bottom: 12px; }
+  .cxA-fig { display: block; width: 100%; height: auto; background: var(--paper); border-radius: 4px; }
+  .cxA-cap { font-size: 11.5px; color: var(--muted); text-align: center; margin-top: 4px; line-height: 1.5; }
+  .cxA-tags { display: grid; gap: 6px; margin: 10px 0 8px; }
+  .cxA-tag { display: grid; grid-template-columns: 58px 1fr; align-items: center; font-size: 13.5px; line-height: 1.5; }
+  .cxA-tag dt { font-size: 12px; font-weight: 700; border-radius: 3px; padding: 2px 0; text-align: center; margin-right: 8px; }
+  .cxA-tag.p dt { background: var(--accent); color: #fff; }
+  .cxA-tag.c dt { background: #fff; color: var(--accent-text); border: 1.5px solid var(--accent-text); }
+  .cxA-tag dd { margin: 0; font-weight: 700; }
+  .cxA-item .cause-t { margin-top: 0; font-size: 13.5px; line-height: 1.85; }
+
+  /* 見本B：因果の流れ */
+  .cxB-item { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 16px 14px; margin-bottom: 12px; }
+  .cxB-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--line); padding-bottom: 10px; }
+  .cxB-head .cause-no { margin: 0; white-space: nowrap; }
+  .cxB-head .cause-h { font-size: 15px; line-height: 1.6; }
+  .cxB-body { display: grid; grid-template-columns: 92px 1fr; gap: 12px; align-items: center; }
+  .cxB-fig { display: block; width: 100%; height: auto; }
+  .cxB-chain { list-style: none; padding: 0; margin: 0; }
+  .cxB-chain li { position: relative; border-radius: 4px; padding: 8px 10px 8px 10px; font-size: 13.5px; line-height: 1.6; }
+  .cxB-chain li + li { margin-top: 20px; }
+  .cxB-chain li + li::before { content: ''; position: absolute; left: 50%; top: -16px; margin-left: -6px; border-left: 6px solid transparent; border-right: 6px solid transparent; border-top: 9px solid #b9c2cc; }
+  .cxB-chain .k { display: block; font-size: 11.5px; font-weight: 700; letter-spacing: .04em; margin-bottom: 1px; }
+  .cxB-chain .c { background: #fff; border: 1.5px solid var(--accent-text); }
+  .cxB-chain .c .k { color: var(--accent-text); }
+  .cxB-chain .m { background: var(--paper); }
+  .cxB-chain .m .k { color: var(--muted); }
+  .cxB-chain .p { background: var(--accent); color: #fff; font-weight: 700; }
+  .cxB-chain .p .k { color: rgba(255,255,255,.9); }
+@media (max-width: 380px) {
+    .cxA-item { grid-template-columns: 104px 1fr; }
+    .cx-steps li { font-size: 12.5px; }
+  }
+
+  /* 見本：特徴・得られること・流れの図 */
+  .pc-top { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+  .pc-fig { width: 62px; height: auto; flex: none; }
+  .pc-sub { display: block; font-size: 15px; color: var(--ink); margin-top: 2px; letter-spacing: 0; }
+  .point-compare-col.is-ours .pc-sub { color: var(--ink); }
+  .p2-fig, .p3-fig { margin-top: 18px; background: var(--paper); border-radius: 6px; padding: 16px 14px 12px; }
+  .p2-fig svg { display: block; width: 100%; max-width: 330px; margin: 0 auto; height: auto; }
+  .p2-cap { text-align: center; font-size: 13.5px; font-weight: 700; color: var(--accent-text); margin-top: 8px; }
+  .p3-fig svg { display: block; width: 100%; max-width: 420px; margin: 0 auto; height: auto; }
+  .p3-note { text-align: right; font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+  .gain-head { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .gain-ic { display: block; width: 46px; }
+@media (max-width: 480px) { .gain-head { flex-direction: row; gap: 12px; } .gain-ic { width: 42px; } }
+  .gain-ic svg, .step-ic svg { display: block; width: 100%; height: auto; }
+  .steps .step-photo { display: block; width: 100% !important; max-width: 300px !important; height: 210px !important; object-fit: cover; object-position: center 62%; border-radius: 6px; margin-top: 14px; }
+  .steps .step-photo-ba { height: auto !important; max-width: 240px !important; }
+  .step-ic { display: inline-block; width: 30px; vertical-align: -8px; margin-right: 10px; }
 </style>
 
   <!-- JSが動く環境だけフェード演出を有効にする（描画前に付ける） -->
@@ -2311,6 +2381,7 @@
     </h1>
     <!-- 2026-11-05 「毎月5名様限定」を撤廃。2026-11-19 「通常1回8,800円のところ初回4,400円」の表示に戻した（山田さん：4,400円だけだとコースが高く見えるため） -->
     <div class="hero-offer-box">
+      <p class="hero-limit">毎月5名様限定</p>
       <p class="hero-anchor">通常1回 <s>8,800円</s> のところ</p>
       <p class="hero-price"><span>初回限定</span>体験セッション80分</p>
       <p class="hero-price-num"><strong>¥4,400</strong><small>税込</small></p>
@@ -2386,72 +2457,88 @@
       <div class="cause-body cause-body-lead fade-in">
         <p>ストレッチ、マッサージ、休養、治療。<br>患部のケアで一時的に良くなっても、走り出すとまた痛くなる。</p>
         <p>その理由は、<strong class="key">痛みが出る原因そのものが変わっていないから</strong>です。</p>
+      </div>
+
+    <div class="cx-flow fade-in">
+      <div class="cx-row cx-row-old">
+        <p class="cx-row-label">痛いところだけをケアすると</p>
+        <ol class="cx-steps">
+          <li>ストレッチ<br>マッサージ<br>休養・治療</li><li class="cx-arr" aria-hidden="true">▶</li>
+          <li>一時的に<br>良くなる</li><li class="cx-arr" aria-hidden="true">▶</li>
+          <li class="cx-bad">走ると<br>また痛む</li>
+        </ol>
+        <svg class="cx-loop" viewBox="0 0 300 26" preserveAspectRatio="none" aria-hidden="true"><path d="M250 2 V14 Q250 22 242 22 H58 Q50 22 50 14 V6" fill="none" stroke="#9aa5b1" stroke-width="2" vector-effect="non-scaling-stroke"/><path d="M45 8 L50 1 L55 8" fill="none" stroke="#9aa5b1" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+        <p class="cx-loop-txt">くり返す</p>
+      </div>
+      <div class="cx-row cx-row-new">
+        <p class="cx-row-label">原因の「動き」を変えると</p>
+        <ol class="cx-steps">
+          <li>原因の<br>動きを<br>見つける</li><li class="cx-arr" aria-hidden="true">▶</li>
+          <li>動きを<br>変える</li><li class="cx-arr" aria-hidden="true">▶</li>
+          <li class="cx-good">痛む場所への<br>負担を<br>減らしていく</li>
+        </ol>
+      </div>
+    </div>
+      <div class="cause-body fade-in" style="margin-top:26px">
         <p>痛みの原因は、痛い場所にあるとは限りません。<br>その場所に負担をかけ続けている<strong class="key">「動き」こそが、本当の原因</strong>です。</p>
       </div>
     <div class="cause-legend fade-in">
       <span><i class="dot-pain"></i>痛いところ</span>
       <span><i class="dot-cause"></i>原因</span>
     </div>
-      <div class="cause-item fade-in">
-        <svg class="cause-fig" viewBox="0 0 120 270" width="100%" aria-hidden="true">
-          <g stroke="var(--bone)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="60" cy="34" r="15"/>
-            <path d="M60 49 V58"/>
-            <path d="M43 58 L77 58 L73 138 L47 138 Z"/>
-            <path d="M44 61 L35 116"/><path d="M76 61 L85 116"/>
-            <path d="M50 138 L44 191 L42 242"/><path d="M70 138 L76 191 L78 242"/>
-            <path d="M42 242 H55"/><path d="M78 242 H91"/>
-          </g>
-          <circle cx="72" cy="140" r="7" fill="#fff" stroke="var(--accent-text)" stroke-width="2.6"/>
-          <circle cx="78" cy="238" r="7" fill="#fff" stroke="var(--accent-text)" stroke-width="2.6"/>
-          <circle cx="76" cy="191" r="11" fill="rgba(240,112,32,.18)"/>
-          <circle cx="76" cy="191" r="6.5" fill="var(--accent)"/>
-        </svg>
+      <div class="cxA-item fade-in">
+        <div><svg class="cxA-fig" viewBox="0 0 140 196" role="img" aria-hidden="true"><defs><marker id="ah1" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="var(--accent)"/></marker></defs><line x1="10" y1="182" x2="132" y2="182" stroke="#c9d1da" stroke-width="2"/>
+<path d="M60 99 L55 131 L42 110" stroke="#aab3bd" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/><path d="M42 110 L37 117" stroke="#aab3bd" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="6.5"/>
+<path d="M59 43 L48 61 L53 77" stroke="#aab3bd" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+<g stroke="var(--deep)" stroke-opacity=".8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 33 L70 88" stroke-width="15"/>
+<path d="M60 43 L81 42" stroke-width="10"/>
+<path d="M60 98 L80 94" stroke-width="11"/>
+<path d="M82 42 L92 60 L79 64" stroke-width="7"/>
+<path d="M80 96 L73 136 L82 175" stroke-width="8.5"/>
+<path d="M77 180 H92" stroke-width="7"/>
+</g>
+<circle cx="70" cy="19" r="11" fill="var(--deep)" fill-opacity=".8"/>
+<path d="M80 96 L81 136 L82 175" stroke="#7d8893" stroke-width="2.2" stroke-dasharray="4 4" fill="none"/>
+<path d="M110 136 H93" stroke="var(--accent)" stroke-width="3.2" fill="none" marker-end="url(#ah1)"/>
+<circle cx="73" cy="136" r="11" fill="rgba(240,112,32,.2)"/><circle cx="73" cy="136" r="6.5" fill="var(--accent)"/><circle cx="80" cy="96" r="7" fill="#fff" stroke="var(--accent-text)" stroke-width="2.8"/><circle cx="82" cy="175" r="7" fill="#fff" stroke="var(--accent-text)" stroke-width="2.8"/></svg></div>
         <div class="cause-txt">
           <span class="cause-no">例 1</span>
-          <p class="cause-h">着地のとき、膝の内側が痛い</p>
-          <p class="cause-t"><span class="cause-label">【原因】</span>足首まわりと股関節がうまく使えず、<b>着地で膝が内側に逃げている</b>。</p>
+          <p class="cause-h">着地のとき、<span style="white-space:nowrap">膝の内側が痛い</span></p>
+          <dl class="cxA-tags"><div class="cxA-tag p"><dt>痛む場所</dt><dd>膝の内側</dd></div><div class="cxA-tag c"><dt>原因</dt><dd>足首まわり・股関節</dd></div></dl>
+          <p class="cause-t">足首まわりと股関節がうまく使えず、<b>着地で膝が内側に逃げている</b>。</p>
         </div>
       </div>
-      <div class="cause-item fade-in">
-        <svg class="cause-fig" viewBox="0 0 120 270" width="100%" aria-hidden="true">
-          <g stroke="var(--bone)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="60" cy="34" r="15"/>
-            <path d="M60 49 V58"/>
-            <path d="M43 58 L77 58 L73 138 L47 138 Z"/>
-            <path d="M44 61 L35 116"/><path d="M76 61 L85 116"/>
-            <path d="M50 138 L44 191 L42 242"/><path d="M70 138 L76 191 L78 242"/>
-            <path d="M42 242 H55"/><path d="M78 242 H91"/>
-          </g>
-          <circle cx="60" cy="88" r="7" fill="#fff" stroke="var(--accent-text)" stroke-width="2.6"/>
-          <circle cx="72" cy="140" r="11" fill="rgba(240,112,32,.18)"/>
-          <circle cx="72" cy="140" r="6.5" fill="var(--accent)"/>
-        </svg>
+      <div class="cxA-item fade-in">
+        <div><svg class="cxA-fig" viewBox="0 0 140 196" role="img" aria-hidden="true"><defs><marker id="ah2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="var(--accent)"/></marker></defs><circle cx="90" cy="20" r="11" fill="var(--deep)" fill-opacity=".8"/>
+<line x1="10" y1="178" x2="132" y2="178" stroke="#c9d1da" stroke-width="2"/>
+<g stroke="var(--deep)" stroke-opacity=".8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M86 33 L78 92" stroke-width="10"/>
+<path d="M85 42 L70 60 L76 78" stroke-width="7"/><path d="M85 42 L100 58 L112 46" stroke-width="7"/>
+<path d="M78 94 L102 116 L96 148 L107 150" stroke-width="7.5" stroke-opacity=".45"/>
+<path d="M78 94 L63 133 L44 168 L55 177" stroke-width="7.5"/></g>
+<path d="M40 188 H16" stroke="var(--accent)" stroke-width="3" fill="none" marker-end="url(#ah2)"/>
+<circle cx="78" cy="94" r="11" fill="rgba(240,112,32,.2)"/><circle cx="78" cy="94" r="6.5" fill="var(--accent)"/><circle cx="85" cy="44" r="7" fill="#fff" stroke="var(--accent-text)" stroke-width="2.8"/><circle cx="70" cy="60" r="7" fill="#fff" stroke="var(--accent-text)" stroke-width="2.8"/></svg></div>
         <div class="cause-txt">
           <span class="cause-no">例 2</span>
           <p class="cause-h">着地のあと、地面を押すときに股関節が痛い</p>
-          <p class="cause-t"><span class="cause-label">【原因】</span>上半身がうまく使えていないぶん、<b>股関節だけで地面を押す割合が大きくなっている</b>。</p>
+          <dl class="cxA-tags"><div class="cxA-tag p"><dt>痛む場所</dt><dd>股関節</dd></div><div class="cxA-tag c"><dt>原因</dt><dd>上半身</dd></div></dl>
+          <p class="cause-t">上半身がうまく使えていないぶん、<b>股関節だけで地面を押す割合が大きくなっている</b>。</p>
         </div>
       </div>
-      <div class="cause-item fade-in">
-        <svg class="cause-fig" viewBox="0 0 120 270" width="100%" aria-hidden="true">
-          <g stroke="var(--bone)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="60" cy="34" r="15"/>
-            <path d="M60 49 V58"/>
-            <path d="M43 58 L77 58 L73 138 L47 138 Z"/>
-            <path d="M44 61 L35 116"/><path d="M76 61 L85 116"/>
-            <path d="M50 138 L44 191 L42 242"/><path d="M70 138 L76 191 L78 242"/>
-            <path d="M42 242 H55"/><path d="M78 242 H91"/>
-          </g>
-          <circle cx="60" cy="132" r="7" fill="#fff" stroke="var(--accent-text)" stroke-width="2.6"/>
-          <circle cx="79" cy="241" r="7" fill="#fff" stroke="var(--accent-text)" stroke-width="2.6"/>
-          <circle cx="77" cy="219" r="11" fill="rgba(240,112,32,.18)"/>
-          <circle cx="77" cy="219" r="6.5" fill="var(--accent)"/>
-        </svg>
+      <div class="cxA-item fade-in">
+        <div><svg class="cxA-fig" viewBox="0 0 140 196" role="img" aria-hidden="true"><defs><marker id="ah3" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="var(--accent)"/></marker></defs><circle cx="86" cy="20" r="11" fill="var(--deep)" fill-opacity=".8"/>
+<line x1="10" y1="178" x2="132" y2="178" stroke="#c9d1da" stroke-width="2"/>
+<g stroke="var(--deep)" stroke-opacity=".8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M83 33 L77 92" stroke-width="10"/>
+<path d="M82 42 L67 60 L73 78" stroke-width="7"/><path d="M82 42 L97 56 L108 44" stroke-width="7"/>
+<path d="M77 94 L62 126 L43 138" stroke-width="7.5" stroke-opacity=".45"/>
+<path d="M77 94 L93 133 L88 170 L104 176" stroke-width="7.5"/></g>
+<path d="M88 150 V166" stroke="var(--accent)" stroke-width="0" fill="none"/>
+<circle cx="84" cy="152" r="11" fill="rgba(240,112,32,.2)"/><circle cx="84" cy="152" r="6.5" fill="var(--accent)"/><circle cx="77" cy="92" r="7" fill="#fff" stroke="var(--accent-text)" stroke-width="2.8"/><circle cx="91" cy="172" r="7" fill="#fff" stroke="var(--accent-text)" stroke-width="2.8"/></svg></div>
         <div class="cause-txt">
           <span class="cause-no">例 3</span>
           <p class="cause-h">着地のとき、アキレス腱が痛い</p>
-          <p class="cause-t"><span class="cause-label">【原因】</span>足首の歪みと腰まわりがうまく使えていないことで、<b>アキレス腱にかかる負担が大きくなっている</b>。</p>
+          <dl class="cxA-tags"><div class="cxA-tag p"><dt>痛む場所</dt><dd>アキレス腱</dd></div><div class="cxA-tag c"><dt>原因</dt><dd>足首・腰まわり</dd></div></dl>
+          <p class="cause-t">足首の歪みと腰まわりがうまく使えていないことで、<b>アキレス腱にかかる負担が大きくなっている</b>。</p>
         </div>
       </div>
     <div class="cause-body cause-body-close fade-in">
@@ -2471,6 +2558,7 @@
   <div class="container">
     <div class="fade-in">
       <span class="section-label">Trial Session</span>
+      <p class="hero-limit offer-limit">毎月5名様限定</p>
       <h2 class="hero-offer-title">体験セッションのご案内</h2>
     </div>
     <div class="offer-compare fade-in">
@@ -2514,11 +2602,17 @@
           <h3 class="point-title">全身の動きから、<br class="sp-br">原因を見つける</h3>
           <div class="point-compare">
             <div class="point-compare-col">
-              <p class="point-compare-h">一般的なアプローチ</p>
+              <div class="pc-top"><svg class="pc-fig" viewBox="0 0 60 112" aria-hidden="true"><g transform="translate(0 0) scale(1)"><circle cx="30" cy="10" r="7" fill="var(--deep)" fill-opacity=".8"/>
+<g stroke="var(--deep)" stroke-opacity=".8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M30 19 V52" stroke-width="8"/><path d="M21 25 H39" stroke-width="6"/>
+<path d="M21 25 L17 42 L18 54" stroke-width="4.5"/><path d="M39 25 L43 42 L42 54" stroke-width="4.5"/>
+<path d="M25 55 H35" stroke-width="7"/><path d="M26 57 L25 82 L25 104" stroke-width="5.5"/><path d="M34 57 L35 82 L35 104" stroke-width="5.5"/></g><circle cx="35" cy="82" r="7" fill="rgba(240,112,32,.2)"/><circle cx="35" cy="82" r="4.2" fill="var(--accent)"/><circle cx="35" cy="82" r="12" fill="none" stroke="#9aa5b1" stroke-width="1.6" stroke-dasharray="3 3"/></g></svg><p class="point-compare-h">一般的なアプローチ<span class="pc-sub">痛いところを処置する</span></p></div>
               <p class="point-compare-t">痛みのある部分への処置<br>ほぐす・電気を当てる・ストレッチ・鍼・冷やす／温める・患部まわりの筋トレ　など</p>
             </div>
             <div class="point-compare-col is-ours">
-              <p class="point-compare-h">Re Move</p>
+              <div class="pc-top"><svg class="pc-fig" viewBox="0 0 60 112" aria-hidden="true"><g transform="translate(0 0) scale(1)"><circle cx="30" cy="10" r="7" fill="var(--deep)" fill-opacity=".8"/>
+<g stroke="var(--deep)" stroke-opacity=".8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M30 19 V52" stroke-width="8"/><path d="M21 25 H39" stroke-width="6"/>
+<path d="M21 25 L17 42 L18 54" stroke-width="4.5"/><path d="M39 25 L43 42 L42 54" stroke-width="4.5"/>
+<path d="M25 55 H35" stroke-width="7"/><path d="M26 57 L25 82 L25 104" stroke-width="5.5"/><path d="M34 57 L35 82 L35 104" stroke-width="5.5"/></g><rect x="5" y="1" width="50" height="108" rx="6" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-dasharray="4 3"/><path d="M35 57 L35 78 M35 86 L35 101" stroke="var(--accent)" stroke-width="1.4" stroke-dasharray="2 2"/><circle cx="35" cy="82" r="7" fill="rgba(240,112,32,.2)"/><circle cx="35" cy="82" r="4.2" fill="var(--accent)"/><circle cx="35" cy="57" r="4.6" fill="#fff" stroke="var(--accent-text)" stroke-width="2"/><circle cx="35" cy="104" r="4.6" fill="#fff" stroke="var(--accent-text)" stroke-width="2"/></g></svg><p class="point-compare-h">Re Move<span class="pc-sub">全身の動きから原因を探す</span></p></div>
               <p class="point-compare-t">全身の動きを見て、痛みの出ている部分に<b>なぜ負担がかかっているのか</b>を分析します。そのうえで、動きを改善するためのエクササイズをお伝えします。</p>
             </div>
           </div>
@@ -2535,6 +2629,15 @@
         </div>
           <h3 class="point-title">「正しいフォーム」ではなく、<br class="sp-br">あなたに合った動きを身につける</h3>
           <p class="point-text">痛みの原因が一人ひとり違うように、身体に合った動き方にも個人差があります。自分に合った動きを身につけることが、痛みを繰り返さず、走り続けるための近道です。</p>
+<div class="p2-fig fade-in"><svg viewBox="0 0 210 104" aria-hidden="true">
+<g transform="translate(4 0)"><circle cx="34" cy="12" r="7" fill="var(--deep)" fill-opacity=".8"/>
+<g stroke="var(--deep)" stroke-opacity=".8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M31 55 L24 75 L13 84" stroke-width="5.5" stroke-opacity=".4"/><path d="M32 28 L23 40 L27 50" stroke-width="4.5" stroke-opacity=".4"/>
+<path d="M33 21 L31 53" stroke-width="7.5"/><path d="M31 55 L41 73 L38 93 L45 95" stroke-width="5.5"/><path d="M32 28 L41 39 L47 31" stroke-width="4.5"/></g></g><g transform="translate(74 0)"><circle cx="46" cy="17" r="7" fill="var(--deep)" fill-opacity=".8"/>
+<g stroke="var(--deep)" stroke-opacity=".8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M28 57 L19 79 L7 90" stroke-width="5.5" stroke-opacity=".4"/><path d="M39 31 L27 41 L30 51" stroke-width="4.5" stroke-opacity=".4"/>
+<path d="M43 25 L28 55" stroke-width="7.5"/><path d="M28 57 L43 71 L41 93 L48 95" stroke-width="5.5"/><path d="M39 31 L50 41 L57 33" stroke-width="4.5"/></g></g><g transform="translate(142 0)"><circle cx="33" cy="12" r="7" fill="var(--deep)" fill-opacity=".8"/>
+<g stroke="var(--deep)" stroke-opacity=".8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M31 55 L17 76 L1 81" stroke-width="5.5" stroke-opacity=".4"/><path d="M31 28 L18 41 L15 53" stroke-width="4.5" stroke-opacity=".4"/>
+<path d="M32 21 L31 53" stroke-width="7.5"/><path d="M31 55 L50 69 L53 91 L60 93" stroke-width="5.5"/><path d="M31 28 L44 39 L52 32" stroke-width="4.5"/></g></g></svg>
+<p class="p2-cap">身体に合った動き方は、一人ひとり違う</p></div>
         </div>
       </div>
       <div class="point-item fade-in">
@@ -2547,6 +2650,19 @@
         </div>
           <h3 class="point-title">最後は、自分の力で<br class="sp-br">動かせるようにする</h3>
           <p class="point-text">セッションで動きが良くなっても、身体には、元の使い方やクセに戻ろうとする働きがあります。だからこそ、あなたに合ったエクササイズをお渡しし、良い動きを自分の力で保てるようにしていきます。</p>
+<div class="p3-fig fade-in"><svg viewBox="0 0 320 170" aria-hidden="true">
+<line x1="34" y1="140" x2="306" y2="140" stroke="#c9d1da" stroke-width="1.5"/>
+<line x1="34" y1="20" x2="34" y2="140" stroke="#c9d1da" stroke-width="1.5"/>
+<text x="28" y="24" text-anchor="end" font-size="11" fill="#666e76" writing-mode="tb" transform="rotate(0)"></text>
+<text x="40" y="16" font-size="11.5" fill="#666e76">動きの良さ</text>
+<text x="306" y="158" text-anchor="end" font-size="11.5" fill="#666e76">時間</text>
+<path d="M40 112 L96 112 Q112 112 120 62" stroke="var(--deep)" stroke-opacity=".75" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="92" y="122" width="56" height="18" rx="3" fill="#eef1f4"/><text x="120" y="135" text-anchor="middle" font-size="11" fill="#1e2022">セッション</text>
+<path d="M120 62 Q170 64 200 92 Q232 112 300 112" stroke="#9aa5b1" stroke-width="2.6" stroke-dasharray="6 5" fill="none"/>
+<text x="300" y="130" text-anchor="end" font-size="12" fill="#666e76">元のクセに戻る</text>
+<path d="M120 62 L300 62" stroke="var(--accent)" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+<text x="300" y="52" text-anchor="end" font-size="12.5" font-weight="700" fill="#b8480c">エクササイズで保つ</text>
+</svg><p class="p3-note">※ イメージです。効果には個人差があります。</p></div>
         </div>
       </div>
     </div>
@@ -2686,15 +2802,15 @@
     </div>
     <div class="gains-list fade-in">
       <div class="gain-item">
-        <span class="gain-no">01</span>
+        <div class="gain-head"><span class="gain-no">01</span><span class="gain-ic"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="9" r="4" fill="var(--deep)" fill-opacity=".8"/><path d="M20 14 V28 M14 18 H26 M20 28 L16 42 M20 28 L24 42" stroke="var(--deep)" stroke-opacity=".8" stroke-width="3.2" fill="none" stroke-linecap="round"/><circle cx="30" cy="30" r="8.5" fill="#fff" fill-opacity=".6" stroke="var(--accent)" stroke-width="2.6"/><path d="M36 36 L43 43" stroke="var(--accent)" stroke-width="3.2" stroke-linecap="round"/></svg></span></div>
         <div><p class="gain-text">痛みの原因になっている動きがわかる</p><p class="gain-sub">なぜその場所に負担が集中しているのかを、検査からお伝えします</p></div>
       </div>
       <div class="gain-item">
-        <span class="gain-no">02</span>
+        <div class="gain-head"><span class="gain-no">02</span><span class="gain-ic"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="26" width="12" height="16" rx="2" fill="#c9d1da"/><rect x="33" y="10" width="12" height="32" rx="2" fill="var(--accent)"/><path d="M17 30 Q24 16 30 16" stroke="var(--accent)" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M26 12 L31 16 L26 20" stroke="var(--accent)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
         <div><p class="gain-text">その動きが変わることを、その場で確かめられる</p><p class="gain-sub">動かしやすさ・動く範囲・痛みが、前後でどう変わったかを一緒に確認します</p></div>
       </div>
       <div class="gain-item">
-        <span class="gain-no">03</span>
+        <div class="gain-head"><span class="gain-no">03</span><span class="gain-ic"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42 Q14 30 22 34 Q30 38 34 22" stroke="var(--deep)" stroke-opacity=".7" stroke-width="2.6" stroke-dasharray="4 4" fill="none" stroke-linecap="round"/><circle cx="6" cy="42" r="3.5" fill="var(--deep)" fill-opacity=".8"/><path d="M34 22 V4" stroke="var(--deep)" stroke-opacity=".8" stroke-width="2.6" stroke-linecap="round"/><path d="M34 5 L45 9 L34 13 Z" fill="var(--accent)"/></svg></span></div>
         <div><p class="gain-text">目標と、そこまでの道すじがわかる</p><p class="gain-sub">いまの状態と目標をもとに、今後の改善の方向性をお伝えします</p></div>
       </div>
     </div>
@@ -2712,6 +2828,7 @@
   <div class="container">
     <div class="fade-in">
       <span class="section-label">Trial Session</span>
+      <p class="hero-limit offer-limit">毎月5名様限定</p>
       <h2 class="hero-offer-title">体験セッションのご案内</h2>
     </div>
     <div class="offer-compare fade-in">
@@ -2757,28 +2874,29 @@
       <div class="step-item fade-in">
         <div class="step-num-wrap"><div class="step-num">01</div></div>
         <div class="step-content">
-          <h3 class="step-title">ヒアリング</h3>
+          <h3 class="step-title"><span class="step-ic"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 10 H30 a4 4 0 0 1 4 4 V26 a4 4 0 0 1 -4 4 H16 L9 36 V30 H6 a4 4 0 0 1 -4 -4 V14 a4 4 0 0 1 4 -4 Z" fill="#eef1f4"/><path d="M20 20 H42 a4 4 0 0 1 4 4 V34 a4 4 0 0 1 -4 4 H40 V44 L33 38 H20 a4 4 0 0 1 -4 -4 V24 a4 4 0 0 1 4 -4 Z" fill="var(--accent)" fill-opacity=".9"/><circle cx="25" cy="29" r="1.8" fill="#fff"/><circle cx="31" cy="29" r="1.8" fill="#fff"/><circle cx="37" cy="29" r="1.8" fill="#fff"/></svg></span>ヒアリング</h3>
           <p class="step-text">悩み、目標、これまで取り組んできたことと、その結果を詳しくお聞きします。</p>
         </div>
       </div>
       <div class="step-item fade-in">
         <div class="step-num-wrap"><div class="step-num">02</div></div>
         <div class="step-content">
-          <h3 class="step-title">分析・評価</h3>
+          <h3 class="step-title"><span class="step-ic"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="7" r="4" fill="var(--deep)" fill-opacity=".8"/><path d="M24 12 V27 M17 16 H31 M24 27 L19 43 M24 27 L29 43" stroke="var(--deep)" stroke-opacity=".8" stroke-width="3.2" fill="none" stroke-linecap="round"/><circle cx="21" cy="36" r="3.4" fill="var(--accent)"/><circle cx="24" cy="27" r="3.2" fill="#fff" stroke="var(--accent-text)" stroke-width="1.8"/><path d="M6 6 V14 M6 6 H14 M42 6 V14 M42 6 H34 M6 46 V38 M6 46 H14 M42 46 V38 M42 46 H34" stroke="var(--accent)" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></span>分析・評価</h3>
           <p class="step-text">動作検査を実施します。ヒアリングと検査から、なぜ痛みが起きてしまうのか、その原因となる動きを分析します。</p>
         </div>
       </div>
       <div class="step-item fade-in">
         <div class="step-num-wrap"><div class="step-num">03</div></div>
         <div class="step-content">
-          <h3 class="step-title">エクササイズ・トレーニング</h3>
+          <h3 class="step-title"><span class="step-ic"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="10" r="4" fill="var(--deep)" fill-opacity=".8"/><path d="M18 15 L22 28 L14 36 L16 44 M22 28 L32 32 L38 42 M19 18 L28 14 M19 18 L10 22" stroke="var(--deep)" stroke-opacity=".8" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 44 H44" stroke="#c9d1da" stroke-width="2"/><path d="M36 10 a8 8 0 1 1 -2 10" stroke="var(--accent)" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M31 18 L34 21 L37 17" stroke="var(--accent)" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>エクササイズ・トレーニング</h3>
           <p class="step-text">原因となる動きに対して、必要なエクササイズやトレーニングを行います。</p>
+          <img class="step-photo" src="img/pillar-self-720.jpg" alt="膝を抱えて行うセルフエクササイズ" width="720" height="900" loading="lazy" decoding="async">
         </div>
       </div>
       <div class="step-item fade-in">
         <div class="step-num-wrap"><div class="step-num">04</div></div>
         <div class="step-content">
-          <h3 class="step-title">振り返り</h3>
+          <h3 class="step-title"><span class="step-ic"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="24" width="11" height="18" rx="2" fill="#c9d1da"/><rect x="32" y="10" width="11" height="32" rx="2" fill="var(--accent)"/><path d="M10 18 Q18 4 30 10" stroke="var(--accent)" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M25 6 L30 10 L25 14" stroke="var(--accent)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>振り返り</h3>
           <p class="step-text">前後で動きがどう変わったのかを振り返りながら、今後の改善の方向性をお伝えします。</p>
         </div>
       </div>
